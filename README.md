@@ -7,6 +7,14 @@
 
 [简体中文版](README.zh-CN.md) | [繁體中文版](README.zh-TW.md) | [日本語版](README.ja-JP.md) | [한국어](README.ko-KR.md) | [Español](README.es-ES.md) | [Português](README.pt-BR.md)
 
+> [!NOTE]
+> **Fork & Localization Notice:** This repository (`truong-nhat-duy/academic-research-skills`) is a personal research fork of [**Academic Research Skills**](https://github.com/Imbad0202/academic-research-skills) (`v3.24.3`, DOI: `10.5281/zenodo.20696614`) created and maintained by **Cheng-I Wu (吳政宜)** under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).  
+> It is maintained here by **Trương Nhật Duy** for empirical economics and public policy workflows in Vietnam (including Vietnamese trigger-keyword localization and XeLaTeX/Biber compatibility). To install directly from this fork in Claude Code:
+> ```text
+> /plugin marketplace add truong-nhat-duy/academic-research-skills
+> /plugin install academic-research-skills
+> ```
+
 A comprehensive suite of Claude Code skills for academic research, covering the full pipeline from research to publication.
 
 **Install in 30 seconds** (Claude Code CLI / VS Code / JetBrains, v3.7.0+):
@@ -102,7 +110,7 @@ The architecture doc supersedes the sprawling pipeline description that used to 
 ## Features at a glance
 
 - **Deep Research** — 13-agent research team with Socratic guided mode, PRISMA systematic review, intent detection, dialogue health monitoring, optional cross-model DA, Semantic Scholar API verification.
-- **Academic Paper** — 12-agent paper writing with Style Calibration, Writing Quality Check, LaTeX hardening, visualization, revision coaching, citation conversion, anti-leakage protocol, and VLM figure verification.
+- **Academic Paper** — 12-agent paper writing pipeline with Style Calibration, Writing Quality Check, LaTeX hardening, visualization, revision coaching, citation conversion, anti-leakage protocol, and VLM figure verification.
 - **Academic Paper Reviewer** — 7-agent multi-perspective peer review with criterion-bound, evidence-anchored narrative judgements (Journal-Fit Reviewer + 3 dynamic reviewers + Devil's Advocate), concession threshold protocol, attack intensity preservation, optional cross-model DA critique / calibration, R&R traceability matrix, read-only constraint. Current live reviews remain `NOT_CALIBRATED`; full calibration produces a bounded candidate profile, while live-profile application is not yet wired.
 - **Academic Pipeline** — 10-stage pipeline orchestrator with adaptive checkpoints, claim verification, Material Passport, optional `repro_lock`, optional cross-model integrity verification, mid-conversation reinforcement, and narrative criterion-by-criterion regression checks (the typed trajectory carrier is deferred).
 - **SR-Screener** — protocol-driven study screening for systematic, scoping and rapid reviews: two blinded AI reviewers plus a third-reviewer adjudicator, ordered exclusion codes, no silent defaults, resumable batch runs, QC (seed studies, near-miss rechecks, kappa and PABAK), PRISMA 2020 counts, EndNote/Zotero RIS groups, and a `literature_corpus[]` handoff to `academic-paper`. AI decisions are decision support; the review team verifies them.
@@ -357,7 +365,7 @@ This work is licensed under [CC-BY-NC 4.0](https://creativecommons.org/licenses/
 **Attribution format:**
 ```
 Based on Academic Research Skills by Cheng-I Wu
-https://github.com/Imbad0202/academic-research-skills
+[https://github.com/Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
 ```
 
 ---
